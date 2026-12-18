@@ -70,6 +70,12 @@
       "fi": "Teemme yhteistyötä supermarkettien, ravintoloiden, kahviloiden ja tapahtumajärjestäjien kanssa antaaksemme ylijäämäruoalle toisen mahdollisuuden roskiin päätymisen sijaan. Vapaaehtoisemme noutavat ylijäämäruokanne sovittuina aikoina veloituksetta ja jakavat sen yhteisöjääkaappien ja ruoanoutojen kautta. Lataa alta yhteistyöpakettimme lukeaksesi, miten kumppanuus toimii, mitä se sisältää ja miten pääset alkuun. Jos sinulla on kysyttävää, yhteistyö- ja operaatiotiimimme auttavat mielellään \u2014 katso yhteystiedot alta."
     },
     "icon_path": "illustrations/GiftEconomy.png",
+    "partner_logos": [
+      "content/partner-logo/eat-poke.svg",
+      "content/partner-logo/k-market.svg",
+      "content/partner-logo/maukas.svg",
+      "content/partner-logo/sodexo.svg"
+    ],
     "hyperlinks": {},
     "files": {
       "Collaboration Pack": {

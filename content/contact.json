@@ -12,5 +12,12 @@
       "fi": "Kysyttävää noudoista, yhteisöjääkaapeista tai päivittäisestä toiminnasta? Ota yhteyttä operaatiotiimiimme."
     },
     "mail_b64": "b3BlcmF0aW9uc0Bmb29kc2hhcmluZy5maQ=="
+  },
+  "General": {
+    "description": {
+      "en": "Not sure who to contact, or have a general question? Reach out to us and we will point you in the right direction.",
+      "fi": "Etkö ole varma, kenelle kannattaisi kirjoittaa, vai onko sinulla yleinen kysymys? Ota yhteyttä, niin ohjaamme sinut oikealle taholle."
+    },
+    "mail_b64": "aW5mb0Bmb29kc2hhcmluZy5maQ=="
   }
 }

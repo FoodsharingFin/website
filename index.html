@@ -54,6 +54,7 @@
       </div>
       <a href="#network"   class="text-on-surface-variant hover:text-primary transition-colors" data-i18n="nav_network">A!FS Map</a>
       <a href="index.html#join/foodprovider" class="text-on-surface-variant hover:text-primary transition-colors" data-i18n="nav_partners">For Partners</a>
+      <a href="#press"     class="text-on-surface-variant hover:text-primary transition-colors" data-i18n="nav_press">Press</a>
       <a href="#contact"   class="text-on-surface-variant hover:text-primary transition-colors" data-i18n="nav_contact">Contact</a>
     </div>
     <div class="flex items-center gap-2 text-xs font-bold text-secondary uppercase tracking-widest">
@@ -64,6 +65,40 @@
   </div>
 </nav>
 
+<!-- Orientation sidebar: transparent, dot-based quick nav highlighting the section in view.
+     Labels reveal both on direct hover and via proximity (see setupOrientationProximity()), so
+     moving the cursor near a dot already reveals its label without needing to land on it exactly. -->
+<nav id="orientation-nav" aria-label="Page sections" class="hidden lg:flex flex-col gap-0.5 fixed right-3 top-1/2 -translate-y-1/2 z-40">
+  <a href="#about"     data-orientation-target="about"     class="orientation-dot group relative flex items-center justify-center p-2">
+    <span class="orientation-dot-visual block w-2 h-2 rounded-full border-2 border-primary/50 bg-transparent transition-colors group-hover:border-primary"></span>
+    <span class="orientation-label absolute right-full mr-2 top-1/2 -translate-y-1/2 whitespace-nowrap bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface text-xs font-bold px-2 py-1 rounded shadow-sm opacity-0 pointer-events-none transition-opacity group-hover:opacity-100" data-i18n="nav_about_us">About Us</span>
+  </a>
+  <a href="#faq"       data-orientation-target="faq"       class="orientation-dot group relative flex items-center justify-center p-2">
+    <span class="orientation-dot-visual block w-2 h-2 rounded-full border-2 border-primary/50 bg-transparent transition-colors group-hover:border-primary"></span>
+    <span class="orientation-label absolute right-full mr-2 top-1/2 -translate-y-1/2 whitespace-nowrap bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface text-xs font-bold px-2 py-1 rounded shadow-sm opacity-0 pointer-events-none transition-opacity group-hover:opacity-100" data-i18n="nav_faq">FAQ</span>
+  </a>
+  <a href="#press-preview" data-orientation-target="press-preview" class="orientation-dot group relative flex items-center justify-center p-2">
+    <span class="orientation-dot-visual block w-2 h-2 rounded-full border-2 border-primary/50 bg-transparent transition-colors group-hover:border-primary"></span>
+    <span class="orientation-label absolute right-full mr-2 top-1/2 -translate-y-1/2 whitespace-nowrap bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface text-xs font-bold px-2 py-1 rounded shadow-sm opacity-0 pointer-events-none transition-opacity group-hover:opacity-100" data-i18n="nav_press">Press</span>
+  </a>
+  <a href="#network"   data-orientation-target="network"   class="orientation-dot group relative flex items-center justify-center p-2">
+    <span class="orientation-dot-visual block w-2 h-2 rounded-full border-2 border-primary/50 bg-transparent transition-colors group-hover:border-primary"></span>
+    <span class="orientation-label absolute right-full mr-2 top-1/2 -translate-y-1/2 whitespace-nowrap bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface text-xs font-bold px-2 py-1 rounded shadow-sm opacity-0 pointer-events-none transition-opacity group-hover:opacity-100" data-i18n="nav_network">A!FS Map</span>
+  </a>
+  <a href="#locations" data-orientation-target="locations" class="orientation-dot group relative flex items-center justify-center p-2">
+    <span class="orientation-dot-visual block w-2 h-2 rounded-full border-2 border-primary/50 bg-transparent transition-colors group-hover:border-primary"></span>
+    <span class="orientation-label absolute right-full mr-2 top-1/2 -translate-y-1/2 whitespace-nowrap bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface text-xs font-bold px-2 py-1 rounded shadow-sm opacity-0 pointer-events-none transition-opacity group-hover:opacity-100" data-i18n="nav_locations">Locations</span>
+  </a>
+  <a href="#timeline"  data-orientation-target="timeline"  class="orientation-dot group relative flex items-center justify-center p-2">
+    <span class="orientation-dot-visual block w-2 h-2 rounded-full border-2 border-primary/50 bg-transparent transition-colors group-hover:border-primary"></span>
+    <span class="orientation-label absolute right-full mr-2 top-1/2 -translate-y-1/2 whitespace-nowrap bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface text-xs font-bold px-2 py-1 rounded shadow-sm opacity-0 pointer-events-none transition-opacity group-hover:opacity-100" data-i18n="nav_timeline">Timeline</span>
+  </a>
+  <a href="#contact"   data-orientation-target="contact"   class="orientation-dot group relative flex items-center justify-center p-2">
+    <span class="orientation-dot-visual block w-2 h-2 rounded-full border-2 border-primary/50 bg-transparent transition-colors group-hover:border-primary"></span>
+    <span class="orientation-label absolute right-full mr-2 top-1/2 -translate-y-1/2 whitespace-nowrap bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface text-xs font-bold px-2 py-1 rounded shadow-sm opacity-0 pointer-events-none transition-opacity group-hover:opacity-100" data-i18n="nav_contact">Contact</span>
+  </a>
+</nav>
+
 <div id="home-view">
 <section class="pt-28 pb-20 px-6 md:px-10 max-w-6xl mx-auto">
   <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -72,7 +107,7 @@
         Aalto<br/><span class="text-secondary">Foodsharing</span>
       </h1>
       <p class="text-xl text-on-surface-variant leading-relaxed mb-8 max-w-lg" data-i18n="hero_subtitle">
-        Foodsharing encourages people to share leftover food that would otherwise go to the trash. We save &amp; share food!
+        Aalto Foodsharing is a Finnish grassroots initiative that contributes to a global movement of food system change through local food rescue collaborations, distribution and community building.
       </p>
       <div class="flex flex-wrap gap-4">
         <a href="#join"
@@ -109,13 +144,13 @@
     </div>
     <div class="flex flex-col items-center text-center p-6 bg-surface-container-lowest border border-outline-variant/20 rounded-lg">
       <img src="illustrations/EarthCare.png" alt="" class="w-20 h-20 mb-3 object-contain">
-      <div class="font-headline text-4xl font-bold text-secondary mb-1">20 000+</div>
-      <div class="text-xs font-bold uppercase tracking-widest text-tertiary" data-i18n="stat_rescued">kg Rescued</div>
+      <div class="font-headline text-4xl font-bold text-secondary mb-1">25+</div>
+      <div class="text-xs font-bold uppercase tracking-widest text-tertiary" data-i18n="stat_rescued">Tonnes Rescued</div>
     </div>
   </div>
 </section>
 
-<section id="about" class="py-24 px-6 md:px-10 max-w-6xl mx-auto text-center">
+<section id="about" class="py-24 px-6 md:px-10 max-w-6xl mx-auto text-left">
   <div class="max-w-3xl mx-auto">
     <h2 class="font-headline text-4xl font-bold text-primary mb-8 tracking-tight" data-i18n="about_title">About Us</h2>
     <div class="space-y-5 text-on-surface-variant leading-relaxed">
@@ -141,6 +176,21 @@
     </h2>
     
     <div id="faq-list" class="space-y-3">
+      </div>
+  </div>
+</section>
+
+<!-- Press preview placed under FAQ -->
+<section id="press-preview" class="py-12 px-6 md:px-10 max-w-6xl mx-auto">
+  <div class="max-w-6xl mx-auto">
+    <div class="flex flex-wrap justify-between items-end gap-4 mb-8">
+      <h2 class="font-headline text-3xl font-bold text-primary tracking-tight" data-i18n="press_preview_title">In the Press</h2>
+      <a href="#press" class="text-sm font-bold text-secondary hover:text-primary transition-colors flex items-center gap-1">
+        <span data-i18n="press_view_all">See all press coverage</span>
+        <span class="material-symbols-outlined text-base">arrow_forward</span>
+      </a>
+    </div>
+    <div id="press-preview-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
       </div>
   </div>
 </section>
@@ -206,6 +256,19 @@
   </section>
 </div>
 
+<div id="press-view" class="hidden">
+  <section class="pt-28 pb-24 px-6 md:px-10 max-w-5xl mx-auto min-h-[70vh]">
+    <a href="#" class="inline-flex items-center gap-1 text-sm font-bold text-secondary hover:text-primary transition-colors mb-10">
+      <span class="material-symbols-outlined text-base">arrow_back</span>
+      <span data-i18n="join_back_home">Back to home</span>
+    </a>
+    <h2 class="font-headline text-4xl font-bold text-primary mb-4 tracking-tight" data-i18n="press_title">Press</h2>
+    <p id="press-subtitle" class="text-on-surface-variant leading-relaxed mb-12 max-w-2xl" data-i18n="press_subtitle">A selection of media coverage and articles about Aalto Foodsharing, newest first.</p>
+    <div id="press-list" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      </div>
+  </section>
+</div>
+
 <footer class="bg-surface-container border-t border-outline-variant/20 pt-16 pb-10 px-6 md:px-10">
   <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-12">
     <div class="max-w-sm">
@@ -222,6 +285,7 @@
           <li><a href="#locations" class="hover:text-primary transition-colors" data-i18n="nav_locations">Locations</a></li>
           <li><a href="#timeline"  class="hover:text-primary transition-colors" data-i18n="nav_timeline">Timeline</a></li>
           <li><a href="#faq"       class="hover:text-primary transition-colors" data-i18n="nav_faq">FAQ</a></li>
+          <li><a href="#press"     class="hover:text-primary transition-colors" data-i18n="nav_press">Press</a></li>
           <li><a href="#contact"   class="hover:text-primary transition-colors" data-i18n="nav_contact">Contact</a></li>
         </ul>
       </div>
@@ -249,12 +313,13 @@
       nav_timeline:       "Timeline",
       nav_faq:            "FAQ",
       nav_partners:       "For Partners",
-      hero_subtitle:      "Foodsharing encourages people to share leftover food that would otherwise go to the trash. We save & share food!",
+      nav_press:          "Press",
+      hero_subtitle:      "Aalto Foodsharing is a Finnish grassroots initiative that contributes to a global movement of food system change through local food rescue collaborations, distribution and community building.",
       hero_cta:           "Join the rescue!",
       stat_points:        "Sharing Points",
       stat_partners:      "Partners",
       stat_volunteers:    "Volunteers",
-      stat_rescued:       "kg Rescued",
+      stat_rescued:       "Tonnes Rescued",
       about_title:        "About Us",
       about_p1:           "Foodsharing is a global movement aimed at reducing food waste together with businesses such as stores and restaurants to prevent edible food from being discarded.",
       about_p2:           "Aalto Foodsharing (A!FS) is a grassroots initiative in Otaniemi dedicated to minimizing food waste, sharing food among students, and fostering a sustainability-focused community. We maintain a campus community fridge, conduct regular food pickups, and organize Foodsharing events.",
@@ -263,6 +328,12 @@
       network_title:      "A!FS Map",
       network_subtitle:   "Our map of community fridges, partner locations and friends. Click markers to see details.",
       faq_title:          "Questions & Answers",
+      press_preview_title: "In the Press",
+      press_view_all:     "See all press coverage",
+      press_title:        "Press",
+      press_subtitle:     "A selection of media coverage and articles about Aalto Foodsharing, newest first.",
+      press_contact_note: "For press inquiries, reach out to us at",
+      press_read_more:    "Read article",
       timeline_title:     "Our Journey",
       timeline_col_operations: "Aalto Foodsharing Operations",
       timeline_col_network:    "Aalto Foodsharing Network",
@@ -283,6 +354,7 @@
       join_links_heading: "Useful Links",
       join_files_heading: "Documents",
       join_contact_heading: "Contact",
+      join_partners_heading: "Our Partners",
     },
     fi: {
       nav_network:        "A!FS-kartta",
@@ -292,12 +364,13 @@
       nav_timeline:       "Historia",
       nav_faq:            "UKK",
       nav_partners:       "Kumppaneille",
-      hero_subtitle:      "Ruoanjakaminen kannustaa ihmisiä jakamaan ylijäämäruokaa, joka muuten päätyisi roskiin. Me pelastamme ja jaamme ruokaa!",
+      nav_press:          "Mediassa",
+      hero_subtitle:      "Aalto Foodsharing on suomalainen ruohonjuuritason aloite, joka edistää maailmanlaajuista ruokajärjestelmän muutosta paikallisen ruoanpelastusyhteistyön, jakelun ja yhteisöllisyyden rakentamisen avulla.",
       hero_cta:           "Liity mukaan!",
       stat_points:        "Jakopistettä",
       stat_partners:      "Kumppania",
       stat_volunteers:    "Vapaaehtoista",
-      stat_rescued:       "kg pelastettu",
+      stat_rescued:       "tonnia pelastettu",
       about_title:        "Meistä",
       about_p1:           "Ruoanjakaminen on maailmanlaajuinen liike, jonka tavoitteena on vähentää ruokahävikkiä yhteistyössä yritysten, kuten kauppojen ja ravintoloiden, kanssa — jotta syömäkelpoinen ruoka ei päätyisi roskiin.",
       about_p2:           "Aalto Foodsharing (A!FS) on ruohonjuuritason aloite Otaniemessä, jonka tavoitteena on minimoida ruokahävikki, jakaa ruokaa opiskelijoiden kesken ja rakentaa kestävää yhteisöä. Ylläpidämme kampuksen yhteisöjääkaappia, teemme säännöllisiä ruokalanoutoja ja järjestämme tapahtumia.",
@@ -306,6 +379,12 @@
       network_title:      "A!FS-kartta",
       network_subtitle:   "Karttamme yhteisöjääkaapeista, kumppaneista ja ystävistä. Klikkaa merkkejä nähdäksesi lisätiedot.",
       faq_title:          "Usein kysytyt kysymykset",
+      press_preview_title: "Mediassa",
+      press_view_all:     "Katso kaikki mediaosumat",
+      press_title:        "Mediassa",
+      press_subtitle:     "Valikoima Aalto Foodsharingista kertovaa mediajulkisuutta ja artikkeleita, uusimmat ensin.",
+      press_contact_note: "Lehdistökyselyissä voit olla yhteydessä meihin osoitteessa",
+      press_read_more:    "Lue artikkeli",
       timeline_title:     "Matkamme",
       timeline_col_operations: "Aalto Foodsharingin toiminta",
       timeline_col_network:    "Aalto Foodsharingin verkosto",
@@ -326,6 +405,7 @@
       join_links_heading: "Hyödylliset linkit",
       join_files_heading: "Asiakirjat",
       join_contact_heading: "Yhteystiedot",
+      join_partners_heading: "Yhteistyökumppanimme",
     }
   };
 
@@ -666,6 +746,36 @@
       .catch(() => console.warn('contact.json not found'));
   }
 
+  // Renders press.json articles (sorted newest first) into the given container.
+  // `limit` truncates the list for the homepage preview; the full Press page omits it.
+  // `compact` drops the long summary paragraph, keeping only the heading + bold intro (smaller preview boxes).
+  function loadPress(lang, containerId, limit, compact) {
+    const el = document.getElementById(containerId);
+    if (!el) return;
+    const t = translations[lang];
+    fetch('content/press.json')
+      .then(r => r.json())
+      .then(items => {
+        const sorted = [...items].sort((a, b) => new Date(b.date) - new Date(a.date));
+        const shown = limit ? sorted.slice(0, limit) : sorted;
+        el.innerHTML = shown.map(item => {
+          const formattedDate = new Date(item.date).toLocaleDateString(lang === 'fi' ? 'fi-FI' : 'en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
+          return `
+          <div class="flex flex-col p-6 bg-surface-container-lowest border border-outline-variant/20 rounded-lg hover:border-primary transition-colors">
+            <div class="text-xs font-bold uppercase tracking-widest text-tertiary mb-2">${formattedDate} &middot; ${item.source}</div>
+            <h3 class="font-headline text-lg font-bold text-primary mb-2">${item.title[lang]}</h3>
+            <p class="text-sm font-bold text-on-surface-variant ${compact ? '' : 'mb-2'}">${mdInline(item.intro[lang])}</p>
+            ${compact ? '' : `<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">${mdInline(item.summary[lang])}</p>`}
+            <a href="${item.url}" target="_blank" rel="noopener" class="text-sm font-bold text-secondary flex items-center gap-1 hover:text-primary transition-colors ${compact ? 'mt-3' : ''}">
+              ${t.press_read_more} <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+          </div>
+        `;
+        }).join('');
+      })
+      .catch(() => console.warn('press.json not found'));
+  }
+
   function loadJoinSelect(lang) {
     fetch('content/audience.json')
       .then(r => r.json())
@@ -693,6 +803,7 @@
         const hyperlinks = Object.entries(item.hyperlinks || {});
         const files = Object.entries(item.files || {});
         const contacts = Object.entries(item.contact || {});
+        const partnerLogos = item.partner_logos || [];
 
         detail.innerHTML = `
           <a href="#join" class="inline-flex items-center gap-1 text-sm font-bold text-secondary hover:text-primary transition-colors mb-10">
@@ -703,6 +814,18 @@
             <img src="${item.icon_path}" onerror="this.style.display='none'" alt="" class="w-20 h-20 mb-6 object-contain"/>
             <h2 class="font-headline text-4xl font-bold text-primary mb-4 tracking-tight">${item.title[lang]}</h2>
             <p class="text-xl text-on-surface-variant leading-relaxed mb-8">${mdInline(item.subtitle[lang])}</p>
+
+            ${partnerLogos.length ? `
+              <h3 class="font-bold text-xs uppercase tracking-widest text-primary mb-4">${t.join_partners_heading}</h3>
+              <div class="partner-marquee mb-8">
+                <div class="partner-marquee-track">
+                  ${[...partnerLogos, ...partnerLogos].map(src => `
+                    <img src="${encodeURI(src)}" onerror="this.style.display='none'" alt="" class="partner-logo-item"/>
+                  `).join('')}
+                </div>
+              </div>
+            ` : ''}
+
             <div class="text-on-surface-variant leading-relaxed mb-12 [&_p]:mb-4 [&_p:last-child]:mb-0">${mdBlock(item.description[lang])}</div>
 
             ${hyperlinks.length ? `
@@ -755,11 +878,28 @@
   function showHomeView() {
     document.getElementById('home-view').classList.remove('hidden');
     document.getElementById('join-view').classList.add('hidden');
+    document.getElementById('press-view').classList.add('hidden');
+    toggleOrientationNav(true);
   }
 
   function showJoinView() {
     document.getElementById('home-view').classList.add('hidden');
     document.getElementById('join-view').classList.remove('hidden');
+    document.getElementById('press-view').classList.add('hidden');
+    toggleOrientationNav(false);
+  }
+
+  function showPressView() {
+    document.getElementById('home-view').classList.add('hidden');
+    document.getElementById('join-view').classList.add('hidden');
+    document.getElementById('press-view').classList.remove('hidden');
+    toggleOrientationNav(false);
+  }
+
+  // The orientation sidebar only makes sense while scrolling the home page.
+  function toggleOrientationNav(show) {
+    const nav = document.getElementById('orientation-nav');
+    if (nav) nav.classList.toggle('lg:flex', show);
   }
 
   function handleRoute(lang) {
@@ -776,6 +916,10 @@
       document.getElementById('join-detail').classList.add('hidden');
       loadJoinSelect(lang);
       window.scrollTo(0, 0);
+    } else if (hash === '#press') {
+      showPressView();
+      loadPress(lang, 'press-list');
+      window.scrollTo(0, 0);
     } else {
       showHomeView();
       if (hash && hash.length > 1) {
@@ -783,6 +927,57 @@
         if (targetEl) setTimeout(() => targetEl.scrollIntoView(), 0);
       }
     }
+  }
+
+  // Highlights the orientation dot matching the section currently in view.
+  let orientationObserver = null;
+  function setupOrientationScrollSpy() {
+    if (orientationObserver) orientationObserver.disconnect();
+    const dots = document.querySelectorAll('#orientation-nav .orientation-dot');
+    if (!dots.length) return;
+    orientationObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const dot = document.querySelector(`.orientation-dot[data-orientation-target="${entry.target.id}"]`);
+        if (dot && entry.isIntersecting) {
+          dots.forEach(d => d.classList.remove('active'));
+          dot.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+    dots.forEach(dot => {
+      const target = document.getElementById(dot.getAttribute('data-orientation-target'));
+      if (target) orientationObserver.observe(target);
+    });
+  }
+
+  // Reveals a dot's label once the cursor comes within range, rather than requiring a precise
+  // hover on the (intentionally small) dot. Runs once; dots stay in the DOM even when the nav
+  // is visually hidden, so the check is harmless (and cheap) while the sidebar is not shown.
+  function setupOrientationProximity() {
+    const PROXIMITY_RADIUS = 60; // px
+    const nav = document.getElementById('orientation-nav');
+    if (!nav) return;
+    const dots = Array.from(nav.querySelectorAll('.orientation-dot'));
+    document.addEventListener('mousemove', (e) => {
+      // nav is `position: fixed`, so offsetParent is always null; check computed display instead.
+      if (getComputedStyle(nav).display === 'none') return; // sidebar hidden (join/press view or mobile)
+      dots.forEach(dot => {
+        const rect = dot.getBoundingClientRect();
+        const dx = e.clientX - (rect.left + rect.width / 2);
+        const dy = e.clientY - (rect.top + rect.height / 2);
+        dot.classList.toggle('is-near', Math.hypot(dx, dy) < PROXIMITY_RADIUS);
+      });
+    }, { passive: true });
+  }
+
+  // Appends the (base64-obfuscated, see README "Email addresses") press contact address to the
+  // Press page intro paragraph.
+  function renderPressContactNote(lang) {
+    const el = document.getElementById('press-subtitle');
+    if (!el) return;
+    const t = translations[lang];
+    const email = atob('aW5mb0Bmb29kc2hhcmluZy5maQ==');
+    el.innerHTML = `${t.press_subtitle} ${t.press_contact_note} <a href="mailto:${email}" class="font-bold text-secondary hover:text-primary transition-colors">${email}</a>.`;
   }
 
   let currentLang = 'en';
@@ -795,10 +990,14 @@
     loadFaq(lang);
     loadTimeline(lang);
     loadContact(lang);
+    loadPress(lang, 'press-preview-grid', 3, true);
+    loadPress(lang, 'press-list');
+    renderPressContactNote(lang);
     // Network map content is also translated per language
     if (typeof loadNetwork === 'function') loadNetwork(lang);
     localStorage.setItem('afs_lang', lang);
     handleRoute(lang);
+    setupOrientationScrollSpy();
   }
 
   window.addEventListener('hashchange', () => handleRoute(currentLang));
@@ -806,6 +1005,7 @@
   // Init on page load
   const savedLang = localStorage.getItem('afs_lang') || 'en';
   setLang(savedLang);
+  setupOrientationProximity();
 </script>
 </body>
 </html>

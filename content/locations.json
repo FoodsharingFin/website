@@ -66,6 +66,15 @@
     "show_where_to_find_us": false
   },
   {
+    "name": { "en": "Maukas", "fi": "Maukas" },
+    "coordinates": [60.182823, 24.828072],
+    "url": "https://maps.app.goo.gl/QSw35srJ7otbrUo99",
+    "description": { "en": "", "fi": "" },
+    "type": { "en": "Collaboration Partner", "fi": "Yhteistyökumppani" },
+    "icon_path": "illustrations/Foodsharer.png",
+    "show_where_to_find_us": false
+  },
+  {
     "name": { "en": "Dodo ry", "fi": "Dodo ry" },
     "coordinates": [60.195362, 24.932767],
     "url": "https://dodo.org/en/",

@@ -219,5 +219,45 @@
         },
         "picture_path": "semester_kick_off_autum_2026.jpeg",
         "type": "operations"
+    },
+    {
+        "year": { "en": "November 2026", "fi": "Marraskuu 2026" },
+        "title": { "en": "Foodsharing Helsinki Kick-off", "fi": "Foodsharing Helsingin käynnistystilaisuus" },
+        "description": {
+            "en": "After establishing an open fridge in Pasila, we are now taking the next steps towards bringing Foodsharing beyond the Aalto campus. In this workshop, we connected over a shared vision of food justice and exchanged practical experience in reducing unnecessary food waste.",
+            "fi": "Perustettuamme avoimen jääkaapin Pasilaan otamme nyt seuraavat askeleet viedäksemme Foodsharingia Aalto-kampuksen ulkopuolelle. Tässä työpajassa kokosimme yhteen jaetun näkemyksen ruokaoikeudenmukaisuudesta ja vaihdoimme käytännön kokemuksia tarpeettoman ruokahävikin vähentämisestä."
+        },
+        "picture_path": "foodsharing_helsinki_workshop.jpg",
+        "type": "operations"
+    },
+    {
+        "year": { "en": "November 2026", "fi": "Marraskuu 2026" },
+        "title": { "en": "New Collaboration: Maukas", "fi": "Uusi yhteistyökumppani: Maukas" },
+        "description": {
+            "en": "From this week onward, we have opened a new collaboration with the local restaurant Maukas on the Aalto campus.",
+            "fi": "Tästä viikosta alkaen olemme aloittaneet uuden yhteistyön paikallisen ravintolan, Maukaksen, kanssa Aalto-kampuksella."
+        },
+        "picture_path": "Maukas_new_partner.jpg",
+        "type": "operations"
+    },
+    {
+        "year": { "en": "December 2026", "fi": "Joulukuu 2026" },
+        "title": { "en": "Foodsharing at the Nordic Climate Justice Coalition", "fi": "Foodsharing Pohjoismaisessa ilmasto-oikeudenmukaisuuden koalitiossa" },
+        "description": {
+            "en": "For the second year, Aalto Foodsharing takes part in an alliance of organisations across the Nordics striving for social and climate justice and collaborating on coordinated actions. We didn't just bring rescued food \u2014 we also hosted a workshop and a small midnight action.",
+            "fi": "Jo toista vuotta peräkkäin Aalto Foodsharing osallistuu pohjoismaiseen järjestöjen liittoumaan, joka tavoittelee sosiaalista ja ilmasto-oikeudenmukaisuutta ja toteuttaa yhdessä koordinoituja toimia. Toimme mukanamme pelastettua ruokaa, mutta järjestimme myös työpajan ja pienen keskiyön toiminnan."
+        },
+        "picture_path": "NCJC_2026.jpg",
+        "type": "network"
+    },
+    {
+        "year": { "en": "December 2026", "fi": "Joulukuu 2026" },
+        "title": { "en": "Yle Visits Aalto Foodsharing", "fi": "Yle vierailee Aalto Foodsharingilla" },
+        "description": {
+            "en": "A reporter and camera crew from Svenska Yle join us for a day of pick-ups and fridge restocking on campus, filming a feature on food rescue and student life in Otaniemi.",
+            "fi": "Toimittaja ja kuvausryhmä Svenska Yleltä seuraavat mukana päivämme noutoja ja jääkaapin täyttöä kampuksella, kuvaten juttua ruoanpelastuksesta ja opiskelijaelämästä Otaniemessä."
+        },
+        "picture_path": "yle_reporting.png",
+        "type": "network"
     }
 ]
